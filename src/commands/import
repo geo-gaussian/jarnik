@@ -41,6 +41,7 @@ for lego in "$@"; do
 	fi
 done
 
+rm -f .lego
 if [ $errors -gt 0 ]; then
 	error	"$errors lego(s) not imported."
 	exit 1
